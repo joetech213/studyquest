@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyQuest</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">📘 StudyQuest</div>
+        <h3 id="welcomeUser"></h3>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Subjects</a></li>
+            <li><a href="#">Leaderboard</a></li>
+            <li><a href="#">Timetable</a></li>
+            <li><a href="#">Profile</a></li>
+        </ul>
+        <div class="nav-buttons">
+
+            <button id="darkModeBtn">
+                🌙
+            </button>
+
+            <button class="login-btn">
+                Login
+            </button>
+
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>
+                Learn Smarter <br>
+                For BECE & Exams 🚀
+            </h1>
+
+            <p>
+                Build streaks, answer quizzes, level up your brain,
+                and become a top student with fun learning.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="start-btn">Start Learning</button>
+                <button class="explore-btn">Explore Subjects</button>
+            </div>
+            <h3 id="quote">
+                Success starts with daily study 📚
+            </h3>
+
+            <!-- STATS -->
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h2>🔥 <span id="streak-value">14</span></h2>
+                    <p>Day Streak</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>⭐ <span id="xp-value">2450</span></h2>
+                    <p>XP Points</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>🏆 <span id="levels-value"></span>12</span></h2>
+                    <p>Levels</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CHARACTER -->
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Student Character">
+        </div>
+
+    </section>
+
+    <!-- SUBJECTS -->
+    <section class="subjects">
+
+        <h2>Popular Subjects</h2>
+
+        <div class="subject-grid">
+
+            <div class="subject-card">
+                <h3>📐 Mathematics</h3>
+                <p>Practice calculations, algebra and geometry.</p>
+            </div>
+
+            <div class="subject-card">
+                <h3>🧪 Basic Science</h3>
+                <p>Learn energy, reproduction, acids and more.</p>
+            </div>
+
+            <div class="subject-card">
+                <h3>📖 English</h3>
+                <p>Improve grammar, comprehension and essays.</p>
+            </div>
+
+            <div class="subject-card">
+                <h3>⚙️ Basic Tech</h3>
+                <p>Master drawing, tools, machines and structures.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DAILY QUEST -->
+    <section class="daily-quest">
+
+        <div class="quest-box">
+            <h2>🎯 Daily Challenge</h2>
+
+            <p>
+                Answer 10 Mathematics questions today
+                to maintain your streak!
+            </p>
+
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button class="challenge-btn">
+                Continue Challenge
+            </button>
+        </div>
+
+    </section>
+    <!-- LEVEL MAP -->
+
+    <section class="level-map">
+
+        <h2>🗺️ Learning Journey</h2>
+
+        <div class="path-container">
+
+            <div class="level completed">
+                <span>1</span>
+                <p>Introduction</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="level completed">
+                <span>2</span>
+                <p>Mathematics</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="level active">
+                <span>3</span>
+                <p>English</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="level locked">
+                <span>🔒</span>
+                <p>Basic Science</p>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="level locked">
+                <span>🔒</span>
+                <p>Basic Tech</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- QUIZ SECTION -->
+
+    <section class="quiz-section">
+
+        <h2>🧠 Daily Quiz Challenge</h2>
+
+        <div class="quiz-box">
+
+            <h3 id="question">
+                What is 12 × 5 ?
+            </h3>
+
+            <div class="options">
+
+                <button class="option">50</button>
+                <button class="option">60</button>
+                <button class="option">70</button>
+                <button class="option">80</button>
+
+            </div>
+
+            <h4 id="score">
+                Score: 0
+            </h4>
+
+        </div>
+
+    </section>
+    <!-- TIMETABLE SECTION -->
+
+    <section class="timetable-section">
+
+        <h2>📅 Study Timetable</h2>
+
+        <!-- TIMETABLE FORM -->
+
+        <div class="timetable-form">
+
+            <input type="text" id="subjectInput" placeholder="Enter Subject">
+
+            <input type="time" id="timeInput">
+
+            <button id="addTimetableBtn">
+                Add Study Time
+            </button>
+
+        </div>
+
+        <!-- TIMETABLE CARDS -->
+
+        <div class="timetable-container" id="timetableContainer">
+
+            <div class="day-card">
+                <h3>Monday</h3>
+                <p>📐 Mathematics</p>
+                <span>4:00 PM - 5:00 PM</span>
+            </div>
+
+            <div class="day-card">
+                <h3>Tuesday</h3>
+                <p>📖 English</p>
+                <span>5:00 PM - 6:00 PM</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 StudyQuest | Learn • Practice • Level Up
+        </p>
+    </footer>
+
+</body>
+
+</html>
